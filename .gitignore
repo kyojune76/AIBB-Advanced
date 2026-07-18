@@ -1,0 +1,7 @@
+workdir/
+.env
+results/*.jsonl
+__pycache__/
+*.pyc
+venv/
+.venv/
